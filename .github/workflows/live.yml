@@ -1,0 +1,31 @@
+name: live
+on:
+  schedule:
+    - cron: "10 5 * * 1-5"     # 10:55 Nepal time
+    - cron: "40 5 * * 1-5"     # 11:25 backup start: runs only if the first one never started
+  workflow_dispatch:
+    inputs:
+      once:
+        description: "Write one snapshot and stop (for testing)"
+        type: boolean
+        default: false
+
+concurrency:
+  group: live
+  cancel-in-progress: false
+
+jobs:
+  live:
+    runs-on: ubuntu-latest
+    timeout-minutes: 280
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install
+        run: pip install git+https://github.com/basic-bgnr/NepseUnofficialApi@180a550c60f1959983b854659e650a4c189a3c0f firebase-admin
+      - name: Collect live prices
+        run: python live_collector.py ${{ inputs.once && 'once' || '' }}
+        env:
+          FIREBASE_KEY: ${{ secrets.FIREBASE_KEY }}
