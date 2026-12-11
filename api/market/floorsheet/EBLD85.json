@@ -1,1 +1,1 @@
-{"status":"success","businessDate":"2026-12-09","data":[{"contractId":2026120901002907,"stockSymbol":"EBLD85","businessDate":"2026-12-09","buyerMemberId":"57","sellerMemberId":"18","contractQuantity":25,"contractRate":1121.0,"contractAmount":28025.0,"tradeTime":"13:07:54"}]}
+{"status":"success","businessDate":"2026-12-10","data":[{"contractId":2026121001004969,"stockSymbol":"EBLD85","businessDate":"2026-12-10","buyerMemberId":"57","sellerMemberId":"25","contractQuantity":100,"contractRate":1120.0,"contractAmount":112000.0,"tradeTime":"13:25:25"}]}
