@@ -1,1 +1,1 @@
-{"status":"success","businessDate":"2026-12-11","data":[{"contractId":2026121101004834,"stockSymbol":"GWFD83","businessDate":"2026-12-11","buyerMemberId":"57","sellerMemberId":"52","contractQuantity":100,"contractRate":1050.0,"contractAmount":105000.0,"tradeTime":"14:23:00"}]}
+{"status":"success","businessDate":"2026-12-16","data":[{"contractId":2026121601003105,"stockSymbol":"GWFD83","businessDate":"2026-12-16","buyerMemberId":"57","sellerMemberId":"17","contractQuantity":15,"contractRate":1050.5,"contractAmount":15757.5,"tradeTime":"12:18:28"}]}

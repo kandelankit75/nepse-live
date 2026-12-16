@@ -1,1 +1,1 @@
-{"status":"success","businessDate":"2026-12-15","data":[{"contractId":2026121501000992,"stockSymbol":"MBLD87","businessDate":"2026-12-15","buyerMemberId":null,"sellerMemberId":null,"contractQuantity":25,"contractRate":1150.0,"contractAmount":28750.0,"tradeTime":"11:42:32"}]}
+{"status":"success","businessDate":"2026-12-16","data":[{"contractId":2026121601001229,"stockSymbol":"MBLD87","businessDate":"2026-12-16","buyerMemberId":"17","sellerMemberId":"13","contractQuantity":20,"contractRate":1160.0,"contractAmount":23200.0,"tradeTime":"11:45:28"}]}

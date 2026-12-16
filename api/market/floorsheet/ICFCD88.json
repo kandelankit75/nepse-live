@@ -1,1 +1,1 @@
-{"status":"success","businessDate":"2026-12-15","data":[{"contractId":2026121501002384,"stockSymbol":"ICFCD88","businessDate":"2026-12-15","buyerMemberId":null,"sellerMemberId":null,"contractQuantity":25,"contractRate":1200.0,"contractAmount":30000.0,"tradeTime":"12:47:30"}]}
+{"status":"success","businessDate":"2026-12-16","data":[{"contractId":2026121601006386,"stockSymbol":"ICFCD88","businessDate":"2026-12-16","buyerMemberId":"5","sellerMemberId":"49","contractQuantity":25,"contractRate":1200.3,"contractAmount":30007.5,"tradeTime":"14:15:34"}]}
