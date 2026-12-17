@@ -1,1 +1,1 @@
-{"status":"success","businessDate":"2026-12-16","data":[{"contractId":2026121601003722,"stockSymbol":"CIZBD90","businessDate":"2026-12-16","buyerMemberId":"47","sellerMemberId":"17","contractQuantity":100,"contractRate":1300.0,"contractAmount":130000.0,"tradeTime":"12:36:58"}]}
+{"status":"success","businessDate":"2026-12-17","data":[{"contractId":2026121701001495,"stockSymbol":"CIZBD90","businessDate":"2026-12-17","buyerMemberId":"47","sellerMemberId":"17","contractQuantity":25,"contractRate":1280.0,"contractAmount":32000.0,"tradeTime":"12:10:48"}]}
