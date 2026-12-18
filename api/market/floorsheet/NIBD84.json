@@ -1,1 +1,1 @@
-{"status":"success","businessDate":"2026-12-17","data":[{"contractId":2026121701004876,"stockSymbol":"NIBD84","businessDate":"2026-12-17","buyerMemberId":"42","sellerMemberId":"49","contractQuantity":5,"contractRate":1080.0,"contractAmount":5400.0,"tradeTime":"14:41:32"}]}
+{"status":"success","businessDate":"2026-12-18","data":[{"contractId":2026121801000080,"stockSymbol":"NIBD84","businessDate":"2026-12-18","buyerMemberId":"42","sellerMemberId":"38","contractQuantity":25,"contractRate":1080.0,"contractAmount":27000.0,"tradeTime":"11:06:12"}]}

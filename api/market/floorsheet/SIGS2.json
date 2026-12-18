@@ -1,1 +1,1 @@
-{"status":"success","businessDate":"2026-12-16","data":[{"contractId":2026121605005136,"stockSymbol":"SIGS2","businessDate":"2026-12-16","buyerMemberId":"42","sellerMemberId":"33","contractQuantity":200,"contractRate":9.84,"contractAmount":1968.0,"tradeTime":"13:52:57"}]}
+{"status":"success","businessDate":"2026-12-18","data":[{"contractId":2026121805007083,"stockSymbol":"SIGS2","businessDate":"2026-12-18","buyerMemberId":"38","sellerMemberId":"58","contractQuantity":1000,"contractRate":9.9,"contractAmount":9900.0,"tradeTime":"14:48:33"}]}
